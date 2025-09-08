@@ -1,0 +1,41 @@
+"2025-09-08 03:14:26,604 INFO  [restartedMain] com.example.bookmanagement.BookmanagementApplication:Starting BookmanagementApplication using Java 21.0.2 with PID 29040 (C:\Users\suleyman\OneDrive\Masaüstü\my projects\bookmanagement\bookmanagement_backend\bookmanagement\target\classes started by suleyman in C:\Users\suleyman\OneDrive\Masaüstü\my projects\bookmanagement\bookmanagement_backend)
+""2025-09-08 03:14:26,607 DEBUG [restartedMain] com.example.bookmanagement.BookmanagementApplication:Running with Spring Boot v3.5.5, Spring v6.2.10
+""2025-09-08 03:14:26,608 INFO  [restartedMain] com.example.bookmanagement.BookmanagementApplication:No active profile set, falling back to 1 default profile: "default"
+""2025-09-08 03:14:26,682 INFO  [restartedMain] org.springframework.boot.devtools.env.DevToolsPropertyDefaultsPostProcessor:Devtools property defaults active! Set 'spring.devtools.add-properties' to 'false' to disable
+""2025-09-08 03:14:26,683 INFO  [restartedMain] org.springframework.boot.devtools.env.DevToolsPropertyDefaultsPostProcessor:For additional web related logging consider setting the 'logging.level.web' property to 'DEBUG'
+""2025-09-08 03:14:27,904 INFO  [restartedMain] org.springframework.data.repository.config.RepositoryConfigurationDelegate:Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+""2025-09-08 03:14:27,971 INFO  [restartedMain] org.springframework.data.repository.config.RepositoryConfigurationDelegate:Finished Spring Data repository scanning in 57 ms. Found 1 JPA repository interface.
+""2025-09-08 03:14:28,862 INFO  [restartedMain] org.springframework.boot.web.embedded.tomcat.TomcatWebServer:Tomcat initialized with port 8080 (http)
+""2025-09-08 03:14:28,892 INFO  [restartedMain] org.apache.catalina.core.StandardService:Starting service [Tomcat]
+""2025-09-08 03:14:28,892 INFO  [restartedMain] org.apache.catalina.core.StandardEngine:Starting Servlet engine: [Apache Tomcat/10.1.44]
+""2025-09-08 03:14:28,969 INFO  [restartedMain] org.apache.catalina.core.ContainerBase.[Tomcat].[localhost].[/]:Initializing Spring embedded WebApplicationContext
+""2025-09-08 03:14:28,970 INFO  [restartedMain] org.springframework.boot.web.servlet.context.ServletWebServerApplicationContext:Root WebApplicationContext: initialization completed in 2286 ms
+""2025-09-08 03:14:29,321 INFO  [restartedMain] org.hibernate.jpa.internal.util.LogHelper:HHH000204: Processing PersistenceUnitInfo [name: default]
+""2025-09-08 03:14:29,463 INFO  [restartedMain] org.hibernate.Version:HHH000412: Hibernate ORM core version 6.6.26.Final
+""2025-09-08 03:14:29,556 INFO  [restartedMain] org.hibernate.cache.internal.RegionFactoryInitiator:HHH000026: Second-level cache disabled
+""2025-09-08 03:14:30,012 INFO  [restartedMain] org.springframework.orm.jpa.persistenceunit.SpringPersistenceUnitInfo:No LoadTimeWeaver setup: ignoring JPA class transformer
+""2025-09-08 03:14:30,059 INFO  [restartedMain] com.zaxxer.hikari.HikariDataSource:HikariPool-1 - Starting...
+""2025-09-08 03:14:30,322 INFO  [restartedMain] com.zaxxer.hikari.pool.HikariPool:HikariPool-1 - Added connection org.postgresql.jdbc.PgConnection@7bb3e4f0
+""2025-09-08 03:14:30,325 INFO  [restartedMain] com.zaxxer.hikari.HikariDataSource:HikariPool-1 - Start completed.
+""2025-09-08 03:14:30,371 WARN  [restartedMain] org.hibernate.orm.deprecation:HHH90000025: PostgreSQLDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+""2025-09-08 03:14:30,397 INFO  [restartedMain] org.hibernate.orm.connections.pooling:HHH10001005: Database info:
+	Database JDBC URL [Connecting through datasource 'HikariDataSource (HikariPool-1)']
+	Database driver: undefined/unknown
+	Database version: 15.5
+	Autocommit mode: undefined/unknown
+	Isolation level: undefined/unknown
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+""2025-09-08 03:14:31,367 INFO  [restartedMain] org.hibernate.engine.transaction.jta.platform.internal.JtaPlatformInitiator:HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+""2025-09-08 03:14:31,447 INFO  [restartedMain] org.springframework.orm.jpa.LocalContainerEntityManagerFactoryBean:Initialized JPA EntityManagerFactory for persistence unit 'default'
+""2025-09-08 03:14:31,878 WARN  [restartedMain] org.springframework.boot.autoconfigure.orm.jpa.JpaBaseConfiguration$JpaWebConfiguration:spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+""2025-09-08 03:14:31,967 INFO  [restartedMain] org.springframework.validation.beanvalidation.OptionalValidatorFactoryBean:Failed to set up a Bean Validation provider: jakarta.validation.NoProviderFoundException: Unable to create a Configuration, because no Jakarta Bean Validation provider could be found. Add a provider like Hibernate Validator (RI) to your classpath.
+""2025-09-08 03:14:32,581 INFO  [restartedMain] org.springframework.boot.devtools.autoconfigure.OptionalLiveReloadServer:LiveReload server is running on port 35729
+""2025-09-08 03:14:32,632 INFO  [restartedMain] org.springframework.boot.web.embedded.tomcat.TomcatWebServer:Tomcat started on port 8080 (http) with context path '/'
+""2025-09-08 03:14:32,652 INFO  [restartedMain] com.example.bookmanagement.BookmanagementApplication:Started BookmanagementApplication in 6.64 seconds (process running for 7.351)
+""2025-09-08 03:15:35,234 INFO  [SpringApplicationShutdownHook] org.springframework.boot.web.embedded.tomcat.GracefulShutdown:Commencing graceful shutdown. Waiting for active requests to complete
+""2025-09-08 03:15:35,252 INFO  [tomcat-shutdown] org.springframework.boot.web.embedded.tomcat.GracefulShutdown:Graceful shutdown complete
+""2025-09-08 03:15:35,256 INFO  [SpringApplicationShutdownHook] org.springframework.orm.jpa.LocalContainerEntityManagerFactoryBean:Closing JPA EntityManagerFactory for persistence unit 'default'
+""2025-09-08 03:15:35,261 INFO  [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource:HikariPool-1 - Shutdown initiated...
+""2025-09-08 03:15:35,266 INFO  [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource:HikariPool-1 - Shutdown completed.
+"
