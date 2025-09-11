@@ -11,6 +11,7 @@ import java.util.List;
 @RestController
 @RequestMapping("/books") // Tüm endpointler /books ile başlar
 @RequiredArgsConstructor
+@CrossOrigin(origins = "http://localhost:3000") // frontend portun
 public class BookController {
 
     private final BookService bookService;

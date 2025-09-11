@@ -16,7 +16,7 @@ public class BookService {
 
     // Yeni kitap ekleme
     public Book addBook(Book book) {
-        // bookRepository.save → veritabanına ekler ve eklenen nesneyi döndürür
+        book.setId(null); // yeni kitap eklerken id null olmalı
         return bookRepository.save(book);
     }
 
